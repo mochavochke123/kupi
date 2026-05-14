@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КупиДом — Продажа 2-комнатной квартиры</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page">
+
+  <!-- ── ШАПКА ── -->
+  <nav class="top-nav">
+    <a href="index.html" class="logo">
+      <img class="logo-img" src="images/logo.png" alt="КупиДом" />
+    </a>
+    <div class="hero-phones">
+      <span>+1 234 567-89-00</span>
+      <span>+1 234 567-89-00</span>
+    </div>
+    <button type="button" class="hero-fav">
+      <img class="fav-icon" src="images/icon-heart.png" alt="" />
+      Избранное
+    </button>
+  </nav>
+
+  <!-- ── МАЛЕНЬКАЯ ПОИСКОВАЯ СТРОКА ── -->
+  <div class="mini-search">
+    <div class="filter-field" style="min-width:180px;">
+      <label>Город</label>
+      <div class="val">Нур-Султан <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+    </div>
+    <div class="filter-field">
+      <label>Площадь</label>
+      <div class="val">120 м² <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+    </div>
+    <div class="filter-field">
+      <label>Комнатность</label>
+      <div class="val">2 <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+    </div>
+    <div class="filter-field">
+      <label>Цена</label>
+      <div class="val" style="font-size:14px;">от 30 000 000 ₸ <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+    </div>
+    <button type="button" class="search-btn" style="padding:12px 28px;">Поиск</button>
+  </div>
+
+  <!-- ── ХЛЕБНЫЕ КРОШКИ ── -->
+  <div class="breadcrumb">
+    <a href="index.html">Главная</a>
+    <span> / </span>
+    <a href="listings.html">Квартиры</a>
+    <span> / </span>
+    <span>ЖК Atlant, 48.2 м², г. Нур-Султан, Есильский район, ул. Сарайшык</span>
+  </div>
+
+  <!-- ── ЗАГОЛОВОК ОБЪЯВЛЕНИЯ ── -->
+  <h1 class="detail-title">
+    Продажа 2-комнатной квартиры в ЖК Atlant, 48.2 м², г. Нур-Султан, Есильский район, ул. Сарайшык
+  </h1>
+
+  <!-- ── ОСНОВНОЙ БЛОК: ФОТО + АГЕНТ ── -->
+  <div class="detail-top">
+
+    <!-- Левая часть: фото -->
+    <div class="detail-photo-col">
+      <img class="detail-main-photo" src="images/apt-1.jpg" alt="Фото квартиры" />
+
+      <!-- Мини-галерея -->
+      <div class="detail-gallery">
+        <img src="images/apt-2.jpg" alt="" />
+        <img src="images/apt-3.jpg" alt="" />
+        <img src="images/apt-4.jpg" alt="" />
+        <div class="gallery-more">+5 фото</div>
+      </div>
+
+      <!-- Строка: цена и параметры -->
+      <div class="detail-price-row">
+        <div>
+          <div class="detail-price">36 400 000 ₸</div>
+          <div class="detail-price-sm">150 000 ₸/м²</div>
+        </div>
+        <div class="detail-params">
+          <div class="dp-item">
+            <div class="dp-label">Город</div>
+            <div class="dp-val">Нур-Султан</div>
+          </div>
+          <div class="dp-item">
+            <div class="dp-label">Площадь</div>
+            <div class="dp-val">48.2 м²</div>
+          </div>
+          <div class="dp-item">
+            <div class="dp-label">Комнат</div>
+            <div class="dp-val">2</div>
+          </div>
+          <div class="dp-item">
+            <div class="dp-label">Этаж</div>
+            <div class="dp-val">8 из 8</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Оценка -->
+      <div class="detail-rating">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-count">+7 (777) — Показать номер телефона</span>
+      </div>
+    </div>
+
+    <!-- Правая часть: агент -->
+    <div class="agent-card">
+      <img class="agent-photo" src="images/team-1.jpg" alt="Агент" />
+      <div class="agent-name">Арманов Адиль Арменович</div>
+      <div class="agent-phone">+7 (777) 000-00-00</div>
+      <button type="button" class="agent-btn-call">Позвонить</button>
+      <button type="button" class="agent-btn-msg">Написать</button>
+      <button type="button" class="agent-btn-fav">♡ Добавить в избранное</button>
+      <div class="agent-info-row">
+        <div>
+          <div class="ai-label">Размещено</div>
+          <div class="ai-val">21 марта 2023</div>
+        </div>
+        <div>
+          <div class="ai-label">Просмотров</div>
+          <div class="ai-val">124</div>
+        </div>
+      </div>
+      <button type="button" class="agent-report">Пожаловаться на объявление</button>
+    </div>
+
+  </div>
+
+  <!-- ── ХАРАКТЕРИСТИКИ ── -->
+  <div class="detail-section">
+    <h3 class="detail-section-title">Характеристики</h3>
+    <table class="char-table">
+      <tr>
+        <td class="char-key">Жилая площадь</td>
+        <td class="char-val">36 м²</td>
+      </tr>
+      <tr>
+        <td class="char-key">Теплоснабжение стен здания</td>
+        <td class="char-val">Газовые</td>
+      </tr>
+      <tr>
+        <td class="char-key">Расположение</td>
+        <td class="char-val">Не угловая</td>
+      </tr>
+      <tr>
+        <td class="char-key">Кухня</td>
+        <td class="char-val">12 м²</td>
+      </tr>
+      <tr>
+        <td class="char-key">Год постройки здания</td>
+        <td class="char-val">2021</td>
+      </tr>
+    </table>
+    <button type="button" class="char-more">Показать полные характеристики</button>
+  </div>
+
+  <!-- ── ОПИСАНИЕ ── -->
+  <div class="detail-section">
+    <h3 class="detail-section-title">Описание</h3>
+    <p class="detail-desc">
+      ● инженерное ограждение в ЖК ATLANT !!! <br/>
+      ● Стоянка ! Паркинг есть на улице. <br/>
+      ● Располагается на рынке ... ... Паркинг место по корпусу Ф-127.<br/>
+      <br/>
+      без бизнес взноса<br/>
+      <br/>
+      Фасс 01. Автоматическое электронное и входные двери.<br/>
+      Видеонаблюдение. Круглосуточная видеонаблюдение, есть охрана, диоп конфиды до 10.<br/>
+      <br/>
+      Балконные лифты<br/>
+      Пожарная сосна<br/>
+      <br/>
+      Практичная, очень теплая, светлая.<br/>
+      Рядом развивающаяся учебные и торговые учреждения — школа №17, №68, детский сад, ТЦу Нурмал, ТЦу Барылыс, фитнесс-центры<br/>
+      <br/>
+      Удобный выезд в любые направления города.
+    </p>
+  </div>
+
+  <!-- ── РАСПОЛОЖЕНИЕ ── -->
+  <div class="detail-section">
+    <h3 class="detail-section-title">Расположение</h3>
+    <div class="detail-map">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=71.38%2C51.14%2C71.46%2C51.20&layer=mapnik&marker=51.169392%2C71.449074"
+        title="Карта"
+        loading="lazy"
+      ></iframe>
+    </div>
+  </div>
+
+  <!-- ── ПОХОЖИЕ КВАРТИРЫ ── -->
+  <div class="detail-section">
+    <h3 class="detail-section-title">Похожие квартиры</h3>
+    <div class="similar-row">
+
+      <div class="sim-card">
+        <img src="images/apt-2.jpg" alt="" />
+        <div class="sim-name">ЖК "Атланта"</div>
+        <div class="sim-desc">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="sim-price">40 млн ₸</div>
+      </div>
+
+      <div class="sim-card">
+        <img src="images/apt-3.jpg" alt="" />
+        <div class="sim-name">ЖК "Атланта"</div>
+        <div class="sim-desc">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="sim-price">42 млн ₸</div>
+      </div>
+
+      <div class="sim-card">
+        <img src="images/apt-4.jpg" alt="" />
+        <div class="sim-name">ЖК "Атланта"</div>
+        <div class="sim-desc">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="sim-price">38 млн ₸</div>
+      </div>
+
+      <div class="sim-card">
+        <img src="images/apt-5.jpg" alt="" />
+        <div class="sim-name">ЖК "Атланта"</div>
+        <div class="sim-desc">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="sim-price">45 млн ₸</div>
+      </div>
+
+      <!-- Последняя карточка — кнопка "Посмотреть все" -->
+      <div class="sim-card sim-more">
+        <a href="listings.html">Посмотреть все →</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── ФУТЕР ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <img class="footer-logo-sm" src="images/logo-small.png" alt="КупиДом" />
+        <p>Lorem ipsum dolor amet, consectetur adipiscing elit. Eget nisl nunc quam ac</p>
+        <div class="social-links">
+          <a href="#"><img src="images/social-fb.png"   alt="Facebook" /></a>
+          <a href="#"><img src="images/social-inst.png" alt="Instagram" /></a>
+          <a href="#"><img src="images/social-tg.png"   alt="Telegram" /></a>
+          <a href="#"><img src="images/social-yt.png"   alt="YouTube" /></a>
+        </div>
+      </div>
+      <div class="footer-col" style="flex:1.5;"></div>
+      <div class="footer-col">
+        <h4>Быстрые ссылки</h4>
+        <a href="index.html">Главная</a>
+        <a href="listings.html">Квартиры</a>
+        <a href="#">О компании</a>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <div class="contact-row">
+          <img src="images/icon-email.png" alt="" />
+          <span style="font-size:13px;color:#d8d8d8;">hello@kupidom.kz</span>
+        </div>
+        <div class="contact-row">
+          <img src="images/icon-phone.png" alt="" />
+          <span style="font-size:13px;color:#d8d8d8;">+7 7172 000 000</span>
+        </div>
+        <div class="contact-row">
+          <img src="images/icon-location.png" alt="" />
+          <span style="font-size:13px;color:#d8d8d8;line-height:1.5;">г. Нур-Султан,<br>пр. Республики, 1</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2022 КУПИДОМ. All rights reserved</span>
+      <div class="footer-links">
+        <a href="#">Terms &amp; Conditions</a>
+        <span class="sep">|</span>
+        <a href="#">Privacy Policy</a>
+        <span class="sep">|</span>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

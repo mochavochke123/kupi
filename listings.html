@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КупиДом — Продажа квартир</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page">
+
+  <!-- ── ШАПКА ── -->
+  <nav class="top-nav">
+    <a href="index.html" class="logo">
+      <img class="logo-img" src="images/logo.png" alt="КупиДом" />
+    </a>
+    <div class="hero-phones">
+      <span>+1 234 567-89-00</span>
+      <span>+1 234 567-89-00</span>
+    </div>
+    <button type="button" class="hero-fav">
+      <img class="fav-icon" src="images/icon-heart.png" alt="" />
+      Избранное
+    </button>
+  </nav>
+
+  <!-- ── ПОИСКОВАЯ СТРОКА ── -->
+  <div class="filter-bar">
+
+    <!-- Строка 1: основные поля -->
+    <div class="filter-row">
+      <div class="filter-field">
+        <label>Город</label>
+        <div class="val">Нур-Султан <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+      </div>
+      <div class="filter-field">
+        <label>от</label>
+        <div class="val">— <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+      </div>
+      <div class="filter-field">
+        <label>до</label>
+        <div class="val">41 <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+      </div>
+      <div class="filter-field">
+        <label>Цена</label>
+        <div class="val" style="font-size:14px;">от 30 000 000 ₸ <img class="chevron" src="images/chevron-down.png" alt="" /></div>
+      </div>
+      <button type="button" class="search-btn" style="padding:12px 28px;">Поиск</button>
+    </div>
+
+    <!-- Строка 2: расширенный фильтр -->
+    <div class="filter-row filter-row-adv">
+      <div class="filter-field-sm">
+        <label>Тип дома</label>
+        <select><option>Выберите год</option></select>
+      </div>
+      <div class="filter-field-sm">
+        <label>Этаж</label>
+        <select><option>Выберите год</option></select>
+      </div>
+      <div class="filter-field-sm">
+        <label>Балкон</label>
+        <select><option>Выберите год</option></select>
+      </div>
+      <div class="filter-field-sm">
+        <label>Год</label>
+        <select><option>Выберите год</option></select>
+      </div>
+      <div class="filter-field-sm">
+        <label>Мат. стен</label>
+        <select><option>Выберите год</option></select>
+      </div>
+      <div class="filter-field-sm">
+        <label>Санузел</label>
+        <select><option>Выберите год</option></select>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── ЗАГОЛОВОК И СОРТИРОВКА ── -->
+  <div class="listings-header">
+    <h2>Продажа квартир в Нур-Султане</h2>
+    <div class="listings-meta">
+      <div class="sort-row">
+        <span class="sort-label">Сортировать по:</span>
+        <button type="button" class="sort-btn active" onclick="setSort(this)">Новые объявления</button>
+        <button type="button" class="sort-btn" onclick="setSort(this)">Цена ↑</button>
+        <button type="button" class="sort-btn" onclick="setSort(this)">Цена ↓</button>
+      </div>
+      <span class="results-count">398 результатов</span>
+    </div>
+  </div>
+
+  <!-- ── КАРТОЧКИ ── -->
+  <div class="cards-grid">
+
+    <!-- Карточка × 10 (одинаковые для учебного примера) -->
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-1.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">40 000 ₸ <span class="pc-price-sm">150 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">8 назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-2.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">42 000 ₸ <span class="pc-price-sm">160 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">11 назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-3.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">38 500 ₸ <span class="pc-price-sm">145 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">2 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-4.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">45 000 ₸ <span class="pc-price-sm">170 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">3 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-5.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">40 000 ₸ <span class="pc-price-sm">152 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">5 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-1.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">41 000 ₸ <span class="pc-price-sm">155 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">6 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-2.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">39 000 ₸ <span class="pc-price-sm">148 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">7 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-3.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">43 500 ₸ <span class="pc-price-sm">165 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">8 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-4.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">37 000 ₸ <span class="pc-price-sm">140 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">9 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+    <a href="detail.html" class="prop-card">
+      <img class="pc-photo" src="images/apt-5.jpg" alt="Квартира" />
+      <div class="pc-info">
+        <div class="pc-price">44 000 ₸ <span class="pc-price-sm">168 ₸/м²</span></div>
+        <div class="pc-title">Atlanт</div>
+        <div class="pc-addr">2 комн., 45 м², 8 этаж из 8</div>
+        <div class="pc-addr">Есильский район, ул. Сарайшык 1</div>
+        <div class="pc-agent">Арманов Адиль Арменович</div>
+        <div class="pc-time">10 ч назад</div>
+      </div>
+      <button type="button" class="pc-heart">♡</button>
+    </a>
+
+  </div>
+
+  <!-- ── ПАГИНАЦИЯ ── -->
+  <div class="pagination">
+    <button type="button" class="page-btn active">1</button>
+    <button type="button" class="page-btn">2</button>
+    <button type="button" class="page-btn">3</button>
+    <span>...</span>
+    <button type="button" class="page-btn next-btn">Следующий →</button>
+  </div>
+
+  <!-- ── ФУТЕР ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <img class="footer-logo-sm" src="images/logo-small.png" alt="КупиДом" />
+        <p>Lorem ipsum dolor amet, consectetur adipiscing elit. Eget nisl nunc quam ac</p>
+        <div class="social-links">
+          <a href="#"><img src="images/social-fb.png"   alt="Facebook" /></a>
+          <a href="#"><img src="images/social-inst.png" alt="Instagram" /></a>
+          <a href="#"><img src="images/social-tg.png"   alt="Telegram" /></a>
+          <a href="#"><img src="images/social-yt.png"   alt="YouTube" /></a>
+        </div>
+      </div>
+      <div class="footer-col" style="flex:1.5;"></div>
+      <div class="footer-col">
+        <h4>Быстрые ссылки</h4>
+        <a href="index.html">Главная</a>
+        <a href="listings.html">Квартиры</a>
+        <a href="#">О компании</a>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <div class="contact-row">
+          <img src="images/icon-email.png" alt="" />
+          <span style="font-size:13px;color:#d8d8d8;">hello@kupidom.kz</span>
+        </div>
+        <div class="contact-row">
+          <img src="images/icon-phone.png" alt="" />
+          <span style="font-size:13px;color:#d8d8d8;">+7 7172 000 000</span>
+        </div>
+        <div class="contact-row">
+          <img src="images/icon-location.png" alt="" />
+          <span style="font-size:13px;color:#d8d8d8;line-height:1.5;">г. Нур-Султан,<br>пр. Республики, 1</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2022 КУПИДОМ. All rights reserved</span>
+      <div class="footer-links">
+        <a href="#">Terms &amp; Conditions</a>
+        <span class="sep">|</span>
+        <a href="#">Privacy Policy</a>
+        <span class="sep">|</span>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  /* Переключение активной кнопки сортировки */
+  function setSort(btn) {
+    document.querySelectorAll('.sort-btn').forEach(function(b) {
+      b.classList.remove('active');
+    });
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>
